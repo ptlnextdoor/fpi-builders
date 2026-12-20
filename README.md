@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# 🐔 fpi-builders
+# fpi-builders
 
 **Build small tools that help New York animal-policy advocates find allies in the State Legislature.**
 
