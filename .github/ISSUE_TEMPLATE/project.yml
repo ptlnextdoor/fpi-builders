@@ -1,0 +1,50 @@
+name: Project
+description: Start a project, or claim one from PROJECTS.md.
+title: "Project: "
+labels: ["project"]
+body:
+  - type: input
+    id: folder
+    attributes:
+      label: Folder
+      description: The folder for the work.
+      placeholder: projects/bill-tagger
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why Matthew needs it
+      description: Which problem does this solve for NY animal-policy work?
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What you will build
+    validations:
+      required: true
+  - type: dropdown
+    id: skills
+    attributes:
+      label: Skills needed
+      options:
+        - Non-coder
+        - Some code
+        - Coder
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How will we know that it is finished?
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I have read the fpi-lab RULES.md, and this project uses official public records only and no private individuals.
+          required: true
