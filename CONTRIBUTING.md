@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. Read the [fpi-lab rules](https://github.com/jamesmvh/fpi-lab/blob/main/RULES.md) first. You do not need to know git: an AI coding assistant can run every command for you.
+Thank you for helping. Read the [rules](README.md#rules) first. You do not need to know git: an AI coding assistant can run every command for you.
 
 ## Before you start
 

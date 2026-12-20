@@ -6,7 +6,7 @@ Pick one, open an issue with the "Project" form, and put the work in `projects/<
 - **Some code:** you can run a script, or ask Claude Code or Gemini to write and run one.
 - **Coder:** you can write and test a small program.
 
-Every project follows the [fpi-lab rules](https://github.com/jamesmvh/fpi-lab/blob/main/RULES.md).
+Every project follows the [rules](README.md#rules).
 
 ## 1. NY bill tagger
 

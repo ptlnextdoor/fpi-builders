@@ -4,54 +4,61 @@
 
 # fpi-builders
 
-**Build small tools that help New York animal-policy advocates find allies in the State Legislature.**
+**Open tools that help New York animal-policy advocates find allies in the State Legislature, from public records.**
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 
-[Projects](PROJECTS.md) · [Start here](CONTRIBUTING.md) · [Rules](https://github.com/jamesmvh/fpi-lab/blob/main/RULES.md) · [Hackathon notes](NOTES.md)
+[Projects](PROJECTS.md) · [Start here](CONTRIBUTING.md) · [Rules](#rules) · [Hackathon notes](NOTES.md)
 
 </div>
 
-This repository is a workshop for friends who want to build tools for animal-policy work in New York. The first user is Matthew Dominguez, a New York animal-policy lobbyist at FPI. He needs to know which state lawmakers will sponsor, co-sponsor and vote for animal bills, and which ones not to approach too early. The main data engine is [jamesmvh/fpi-lab](https://github.com/jamesmvh/fpi-lab). This repository holds the side projects around it. You do not need to be a programmer to help.
+The first user is Matthew Dominguez, an animal-policy lobbyist at FPI. He needs to know which NY lawmakers will sponsor, co-sponsor and vote for animal bills. You do not need to be a programmer to help.
 
-## Live demos
+## What you can build
 
-These run on a private Tailscale address for now. You can open them only from a device on the owner's tailnet. Ask in the group chat for access.
+- **[Bill tagging and record review](PROJECTS.md#1-ny-bill-tagger).** Check bills and records by hand so that they can count in the scores.
+- **[Albany digest and meeting packets](PROJECTS.md#3-session-tracker-and-weekly-albany-digest).** Give Matthew a weekly summary and one page per lawmaker.
+- **[New data sources](PROJECTS.md#6-next-state-pipeline).** Add floor speeches, Senate votes, new members and other states.
+- **[Public-records maps](PROJECTS.md#7-corporate-campaign-public-records-maps).** Map the records about a company or a new factory farm.
 
-- **[Ally Finder](http://100.127.29.29:8741/site/allies.html).** Paste a list of animal bills and get every current NY lawmaker ranked by sponsorships, co-sponsorships, committee votes and floor votes.
-- **[Receipt Checker](http://100.127.29.29:8741/site/receipt.html).** Paste a claim about a lawmaker and see the official records that support it or do not support it.
-- **[NY legislator dossiers](http://100.127.29.29:8741/site/ny/members/index.html).** One page for each of the 212 NY senators and assemblymembers, with party, district, committees and recorded animal-bill actions.
-- **[CAFO-Watch map](http://100.127.29.29:8732/web/).** A satellite map of new factory farms, from [ptlnextdoor/cafo-watch](https://github.com/ptlnextdoor/cafo-watch).
+[PROJECTS.md](PROJECTS.md) has all ten projects, with skills needed and done-when.
 
 ## Quick start
 
 1. Ask the owner (ptlnextdoor) to add you as a collaborator.
 2. Clone the repository: `gh repo clone ptlnextdoor/fpi-builders`.
-3. Pick a project in [PROJECTS.md](PROJECTS.md). Each one says which skills it needs.
-4. Open an issue with the "Project" form, so that others know you are on it.
-5. Make a branch, do the work in `projects/<name>/`, and open a pull request.
+3. Pick a project in [PROJECTS.md](PROJECTS.md).
+4. Open an issue with the "Project" form.
+5. Make a branch, work in `projects/<name>/`, and open a pull request.
 
-[CONTRIBUTING.md](CONTRIBUTING.md) gives each step in detail. It also tells you how to ask Claude Code or Gemini to run git for you.
+[CONTRIBUTING.md](CONTRIBUTING.md) explains each step, and how to let Claude Code or Gemini run git for you.
 
-## The rules
+## Rules
 
-Every project follows the [fpi-lab rules](https://github.com/jamesmvh/fpi-lab/blob/main/RULES.md). In short:
+Every project follows the rules of fpi-lab, the main data engine:
 
-- Use official public records only, and link each fact to its record.
-- Never match a person to a record on a name alone.
-- "Unknown" is not "absent". A missing record is not a "no" vote.
-- Show money beside the record. Never say that money caused a vote.
-- Politics only. No private life, and no private individuals (no donor or voter lists of ordinary people).
+1. Use official public records only, and link each fact to its record.
+2. Never match a person to a record on a name alone.
+3. "Unknown" is not "absent". A missing record is not a "no" vote.
+4. Show money beside the record. Never say that money caused a vote.
+5. Politics only. No private life, and no private individuals.
+
+## Live demos
+
+These run on a private Tailscale address for now. Ask in the group chat for access.
+
+- [Ally Finder](http://100.127.29.29:8741/site/allies.html): rank current NY lawmakers by their record on a list of bills.
+- [Receipt Checker](http://100.127.29.29:8741/site/receipt.html): check a claim about a lawmaker against the records.
+- [NY legislator dossiers](http://100.127.29.29:8741/site/ny/members/index.html): one page for each of the 212 lawmakers.
+- [CAFO-Watch map](http://100.127.29.29:8732/web/): new factory farms seen from satellite imagery.
 
 ## Repository layout
 
-- [`projects/`](projects/): one folder for each project, each with its own README.
-- [`projects/_template/`](projects/_template/): copy this folder to start a new project.
-- [`PROJECTS.md`](PROJECTS.md): starter projects and ideas.
-- [`NOTES.md`](NOTES.md): what happened at the 19 December 2026 hackathon.
-- [`PEOPLE.md`](PEOPLE.md): who was in the room.
+- [`projects/`](projects/): one folder for each project. Copy [`_template/`](projects/_template/) to start.
+- [`docs/`](docs/): images.
 - [`.github/`](.github/): issue and pull request templates.
+- [`NOTES.md`](NOTES.md) and [`PEOPLE.md`](PEOPLE.md): the 19 December 2026 hackathon and who was there.
 
 ## License
 
-[MIT](LICENSE). You can use, copy and change this code if you keep the license notice. Data that projects fetch keeps the license of its source.
+[MIT](LICENSE). You can use and change this code if you keep the license notice.

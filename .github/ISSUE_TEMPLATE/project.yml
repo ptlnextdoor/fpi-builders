@@ -46,5 +46,5 @@ body:
     attributes:
       label: Rules
       options:
-        - label: I have read the fpi-lab RULES.md, and this project uses official public records only and no private individuals.
+        - label: I have read the rules in the README, and this project uses official public records only and no private individuals.
           required: true

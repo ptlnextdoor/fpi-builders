@@ -31,7 +31,7 @@ He also asked for these:
 
 ## Decisions
 
-- **Rules.** All work follows the [fpi-lab rules](https://github.com/jamesmvh/fpi-lab/blob/main/RULES.md).
+- **Rules.** All work follows the [rules](README.md#rules).
 - **No private individuals.** An idea to match donors and voter files was not built. It is about private individuals, and the rules do not allow it.
 - **New York first.** New York comes first, then other states. Federal data comes later for this track.
 - **Floor speeches.** Floor speeches are a possible later signal.
