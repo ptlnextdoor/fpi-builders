@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/images/hero.png" alt="fpi builders: tools that help New York animal advocates find their allies, from public records" width="100%"></p>
+
 <div align="center">
 
 # 🐔 fpi-builders
