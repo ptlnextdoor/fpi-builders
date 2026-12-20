@@ -45,12 +45,13 @@ Every project follows the rules of fpi-lab, the main data engine:
 
 ## Live demos
 
-These run on a private Tailscale address for now. Ask in the group chat for access.
+These are temporary public demo links. They may change.
 
-- [Ally Finder](http://100.127.29.29:8741/site/allies.html): rank current NY lawmakers by their record on a list of bills.
-- [Receipt Checker](http://100.127.29.29:8741/site/receipt.html): check a claim about a lawmaker against the records.
-- [NY legislator dossiers](http://100.127.29.29:8741/site/ny/members/index.html): one page for each of the 212 lawmakers.
-- [CAFO-Watch map](http://100.127.29.29:8732/web/): new factory farms seen from satellite imagery.
+- [Hub](https://ensures-oasis-twenty-where.trycloudflare.com/site/index.html): one page with links to every demo.
+- [Ally Finder](https://ensures-oasis-twenty-where.trycloudflare.com/site/allies.html): rank current NY lawmakers by their record on a list of bills.
+- [Receipt Checker](https://ensures-oasis-twenty-where.trycloudflare.com/site/receipt.html): check a claim about a lawmaker against the records.
+- [NY legislator dossiers](https://ensures-oasis-twenty-where.trycloudflare.com/site/ny/members/index.html): one page for each of the 212 lawmakers.
+- [CAFO-Watch map](https://urls-photographs-long-moderators.trycloudflare.com/): new factory farms seen from satellite imagery.
 
 ## Repository layout
 
