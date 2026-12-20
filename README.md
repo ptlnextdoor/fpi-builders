@@ -33,6 +33,57 @@ The first user is Matthew Dominguez, an animal-policy lobbyist at FPI. He needs 
 
 [CONTRIBUTING.md](CONTRIBUTING.md) explains each step, and how to let Claude Code or Gemini run git for you.
 
+## How fpi-lab was built
+
+<p><img src="docs/images/built.png" alt="Merged pull requests on fpi-lab by author: Aayushya Patel 116, Yash Patel 34, Jerry Xiao 29, Matthew Dominguez 22, James Morgan 16. Measured 2026-12-20 04:29 UTC." width="100%"></p>
+
+[fpi-lab](https://github.com/jamesmvh/fpi-lab) is the data engine under these projects. James Morgan made the repository and wrote its rules and roadmap. Jerry Xiao (i098) built the scorecard engine and its dashboard. Yash Patel (PatelTheKanu) built the NY bill data, the tagging log and the Dolt database. Matthew Dominguez gave the bill list and the scoring weights. Aayushya Patel (ptlnextdoor) built the public-records data layer and the tools on top of it.
+
+### Merged pull requests, measured 2026-12-20 04:29 UTC
+
+| Contributor | Merged PRs | Share | Main areas |
+|---|---:|---:|---|
+| Aayushya Patel (ptlnextdoor) | 116 | 53.5% | NY votes and Ally Finder, NY and federal lobbying, PAC money, SEC and USDA records, Federal Register, dossiers, briefings, data checks |
+| Yash Patel (PatelTheKanu) | 34 | 15.7% | Rating method and weights, two-person tagging logs, NY bill tracker, bill pages, Dolt database |
+| Jerry Xiao (i098) | 29 | 13.4% | Scorecard CLI and dashboard, NY fetcher and bill classifier, scoring rules, CI |
+| Matthew Dominguez (matthewtdominguez-ops) | 22 | 10.1% | FPI's NY bill list, site pages and copy, newcomer docs, roll-call source notes |
+| James Morgan (jamesmvh) | 16 | 7.4% | Query server, research on how animal laws pass, rules, site, NY bill search |
+| Total | 217 | | |
+
+Source: `gh pr list -R jamesmvh/fpi-lab --state merged`, counted by PR author. Commits pushed to main without a PR are not counted. Closed issues by assignee: ptlnextdoor 34, PatelTheKanu 24, matthewtdominguez-ops 20, jamesmvh 7, i098 4.
+
+<details>
+<summary>The 116 ptlnextdoor PRs, by area</summary>
+
+| Area | PRs |
+|---|---:|
+| NY votes and Ally Finder | 27 |
+| NY lobbying and money | 17 |
+| Federal lobbying (LDA) | 14 |
+| Federal members, organisation lists, House disclosures, relationships, Dolt sync | 14 |
+| Site and UI | 9 |
+| Briefings and hearing view | 8 |
+| Data checks and fetch log | 8 |
+| USDA boards | 5 |
+| Federal Register and comments | 5 |
+| SEC corporate ties | 4 |
+| Legislator dossiers | 3 |
+| FEC PAC money | 2 |
+
+</details>
+
+### What the data layer covers
+
+Counts from the data files on fpi-lab main, 2026-12-20. The farm count comes from the CAFO-Watch map data, which the dossiers read.
+
+- 11,771 NY sponsor, co-sponsor, committee and floor vote records.
+- 1,222 NY lobbying filings and 315 federal LD-2 lobbying filings.
+- 4,469 PAC contributions to members of Congress, from FEC bulk files.
+- 15 SEC-listed animal agriculture companies, with 1,194 listed subsidiaries.
+- 87 checkoff board members and 198 USDA advisory committee seats.
+- 212 NY legislator dossiers, plus 51 short pages for members-elect.
+- 1,200 permitted NY factory farms mapped to their districts.
+
 ## Rules
 
 Every project follows the rules of fpi-lab, the main data engine:
